@@ -1,0 +1,28 @@
+{
+  "name": "pluscode-decoder",
+  "version": "1.0.0",
+  "description": "Decode Google Plus Codes to latitude/longitude using open-location-code",
+  "keywords": [
+    "plus-codes",
+    "open-location-code",
+    "geocoding"
+  ],
+  "license": "MIT",
+  "author": "",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/demo.ts",
+    "dev": "ts-node src/demo.ts"
+  },
+  "dependencies": {
+    "open-location-code": "^1.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/open-location-code": "^1.0.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  }
+}
